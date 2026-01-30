@@ -1,0 +1,8 @@
+when using [] or () or any operator be ready to always  use space
+
+[ $name -gt 18 ] not [$name -gt 18] this is wrong  
+but for declaring array no space 
+myarr=("item1" "item2")
+not myarr = ( "item1" "item2" )
+
+instead of let for arithmetic ((exp)) can also be used

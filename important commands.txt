@@ -1,0 +1,2 @@
+$(hostname) for pc name
+Date for date
